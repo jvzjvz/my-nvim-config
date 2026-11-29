@@ -82,6 +82,7 @@ local colorschemes = {
     -- 'https://github.com/stancl/alabaster-rose.nvim',
     -- { src = 'https://github.com/mandalay-rp/jellybeans-lua.nvim', name = 'jellybeans-lua' }
     -- 'https://github.com/Lokaltog/vim-monotone'
+    'https://github.com/abxengg/hell-pine.nvim',
 }
 
 vim.pack.add(colorschemes)
@@ -397,7 +398,7 @@ local tinted_default_config = {
 
 -- local tinted_default_scheme = 'base24-arthur'
 -- local tinted_default_scheme = 'base16-terracotta-dark'
-local tinted_default_scheme = 'base16-sequoia-moonlight-dark'
+local tinted_default_scheme = 'base24-lumina-olive-dark'
 
 require('tinted-nvim').setup {
     -- default_scheme = 'base24-twilight',
@@ -433,7 +434,7 @@ require('tinted-nvim').setup {
     }
 }
 
-vim.cmd.colorscheme('lapis')
+vim.cmd.colorscheme(tinted_default_scheme)
 
 vim.api.nvim_create_autocmd('ColorScheme', {
     callback = function ()
