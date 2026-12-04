@@ -83,6 +83,7 @@ local colorschemes = {
     -- { src = 'https://github.com/mandalay-rp/jellybeans-lua.nvim', name = 'jellybeans-lua' }
     -- 'https://github.com/Lokaltog/vim-monotone'
     'https://github.com/abxengg/hell-pine.nvim',
+    'https://github.com/RazikSF/lumina-themes'
 }
 
 vim.pack.add(colorschemes)
