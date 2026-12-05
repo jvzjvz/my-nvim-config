@@ -398,7 +398,8 @@ local tinted_default_config = {
 
 -- local tinted_default_scheme = 'base24-arthur'
 -- local tinted_default_scheme = 'base16-terracotta-dark'
-local tinted_default_scheme = 'base24-lumina-olive-dark'
+-- local tinted_default_scheme = 'base24-lumina-olive-dark'
+local tinted_default_scheme = 'base24-fun-forrest'
 
 require('tinted-nvim').setup {
     -- default_scheme = 'base24-twilight',
