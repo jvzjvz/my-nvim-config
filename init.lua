@@ -76,9 +76,15 @@ local qol_extensions = {
     'https://github.com/folke/which-key.nvim',
     'https://github.com/xiyaowong/transparent.nvim',
     'https://github.com/lewis6991/gitsigns.nvim',
+    'https://github.com/folke/zen-mode.nvim'
 }
 vim.pack.add(qol_extensions)
 
+require('zen-mode').setup {}
+
+vim.keymap.set('n', '<Space>F', function ()
+    vim.cmd('ZenMode')
+end, { desc = 'Toggle Zen Mode'})
 
 require('treesitter-context').setup {
     separator = '-',
@@ -87,10 +93,6 @@ require('treesitter-context').setup {
 vim.keymap.set('n', '<Space>C', function()
     vim.cmd('TSContext toggle')
 end, { desc = 'Toggle TreeSitter Context'})
-
-vim.keymap.set('n', '<Space>D', function ()
-    vim.diagnostic.enable(not vim.diagnostic.is_enabled())
-end, { desc = 'Toggle Diagnostics' })
 
 require('which-key').setup {}
 
@@ -112,6 +114,11 @@ vim.diagnostic.config({
     virtual_text = true
     -- virtual_lines = true
 })
+
+vim.keymap.set('n', '<Space>D', function ()
+    vim.diagnostic.enable(not vim.diagnostic.is_enabled())
+end, { desc = 'Toggle Diagnostics' })
+
 
 vim.g.compile_mode = {
     default_command = {
