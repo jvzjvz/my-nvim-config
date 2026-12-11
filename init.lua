@@ -34,12 +34,6 @@ vim.opt.cursorline = false
 vim.opt.foldcolumn = '1'
 vim.opt.smoothscroll = true
 vim.opt.guicursor = 'a:block'
--- vim.opt.guicursor = {
---     'n-v-c:block-Cursor',
---     -- 'n-v-c:block-Cursor/lCursor-blinkwait1000-blinkon100-blinkoff100',
---     'i-ci:block-Cursor/lCursor-blinkwait1000-blinkon100-blinkoff100',
---     'r:hor50-Cursor/lCursor-blinkwait100-blinkon100-blinkoff100'
--- }
 
 vim.opt.clipboard = 'unnamedplus'
 
@@ -50,19 +44,6 @@ vim.opt.incsearch = true
 vim.opt.showmode = false
 vim.opt.confirm = true
 vim.opt.signcolumn = 'no'
-
--- local PLUGIN_LOAD_TABLE = {}
---
--- function load_plugin(link, name, load_func)
---     vim.pack.add(link)
---     if name ~= nil and load_func ~= nil then
---         PLUGIN_LOAD_TABLE[name] = load_func
---         require(name).setup{
---         }
---     end
--- end
-
--- vim.opt.viewoptions = {'folds', 'cursor'}
 
 vim.api.nvim_create_autocmd('BufWinLeave', {
     pattern = "*",
@@ -106,6 +87,10 @@ require('treesitter-context').setup {
 vim.keymap.set('n', '<Space>C', function()
     vim.cmd('TSContext toggle')
 end, { desc = 'Toggle TreeSitter Context'})
+
+vim.keymap.set('n', '<Space>D', function ()
+    vim.diagnostic.enable(not vim.diagnostic.is_enabled())
+end, { desc = 'Toggle Diagnostics' })
 
 require('which-key').setup {}
 
@@ -270,13 +255,6 @@ local map = vim.keymap.set
 map('n', '[c', function()
   require('treesitter-context').go_to_context(1)
 end, { silent = true })
-
--- map('n', ']c', function()
---   require('treesitter-context').go_to_context(-1)
--- end, { silent = true })
-
--- map({ 'n' }, '<leader>c', 'gcc', { remap = true })
--- map({ 'v' }, '<leader>c', 'gc', { remap = true })
 
 -- tab & shift tab for buffer switching
 map('n', '<Tab>', ':bnext<CR>', { desc = 'Next buffer' })
