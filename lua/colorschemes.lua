@@ -425,6 +425,7 @@ require('tinted-nvim').setup {
     },
 
     schemes = {
+        ['base16-everforest-dark-hard'] = tinted_default_config,
         ['base16-pastelon-de-amarillos-dark'] = tinted_default_config,
         ['base24-arthur'] = tinted_default_config,
         ['base24-ayu-dark'] = tinted_default_config,
