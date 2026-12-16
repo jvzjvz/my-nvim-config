@@ -42,9 +42,9 @@ require('blink.cmp').setup {
             auto_show = false
         },
 
-        ghost_text = {
-            enabled = true,
-        },
+        -- ghost_text = {
+        --     enabled = true,
+        -- },
     },
 
     sources = {
