@@ -83,10 +83,15 @@ local colorschemes = {
     -- { src = 'https://github.com/mandalay-rp/jellybeans-lua.nvim', name = 'jellybeans-lua' }
     -- 'https://github.com/Lokaltog/vim-monotone'
     'https://github.com/abxengg/hell-pine.nvim',
-    'https://github.com/RazikSF/lumina-themes'
 }
 
 vim.pack.add(colorschemes)
+
+require('vague').setup {
+    colors = {
+        bg = '#111111'
+    }
+}
 
 local xeno = require('xeno')
 
@@ -187,7 +192,8 @@ require('kanagawa').setup {
         theme = {
             all = {
                 ui = {
-                    bg_gutter = 'none'
+                    bg_gutter = 'none',
+                    bg = '#000000'
                 }
             }
         }
@@ -401,6 +407,7 @@ local tinted_default_config = {
 -- local tinted_default_scheme = 'base16-terracotta-dark'
 -- local tinted_default_scheme = 'base24-lumina-olive-dark'
 local tinted_default_scheme = 'base24-fun-forrest'
+-- local tinted_default_scheme = 'base16-arroz-con-dulce'
 
 require('tinted-nvim').setup {
     -- default_scheme = 'base24-twilight',
@@ -437,7 +444,7 @@ require('tinted-nvim').setup {
     }
 }
 
-vim.cmd.colorscheme(tinted_default_scheme)
+vim.cmd.colorscheme('vague')
 
 vim.api.nvim_create_autocmd('ColorScheme', {
     callback = function ()

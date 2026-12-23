@@ -33,7 +33,7 @@ vim.opt.relativenumber = true
 vim.opt.cursorline = false
 vim.opt.foldcolumn = '1'
 vim.opt.smoothscroll = true
-vim.opt.guicursor = 'a:block'
+-- vim.opt.guicursor = 'a:block'
 
 vim.opt.clipboard = 'unnamedplus'
 
