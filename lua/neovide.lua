@@ -1,8 +1,9 @@
 local N = {}
 
-vim.g.neovide_fullscreen = true
+vim.g.neovide_fullscreen = false
 vim.g.neovide_refresh_rate = 144
 vim.g.neovide_hide_mouse_when_typing = true
+vim.g.neovide_disable_all_animations = 1
 
 -- vim.o.guifont = 'JetBrainsMono Nerd Font Mono:h12'
 -- vim.o.guifont = 'LythMono Nerd Font:h13'

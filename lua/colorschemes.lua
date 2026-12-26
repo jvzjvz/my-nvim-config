@@ -3,8 +3,6 @@ local C = {}
 local colorschemes = {
     'https://github.com/rktjmp/lush.nvim', -- common dependency and for custom theme making
     'https://github.com/jvzjvz/lapis.nvim',
-    'https://github.com/jvzjvz/dragon.nvim',
-    'https://github.com/jvzjvz/gild.nvim',
     'https://github.com/jvzjvz/rose_dark.nvim',
     'https://github.com/jvzjvz/twilight.nvim',
     'https://github.com/jvzjvz/autumn_night.nvim',
@@ -65,7 +63,6 @@ local colorschemes = {
     'https://github.com/kepano/flexoki-neovim',
     -- 'https://github.com/tinted-theming/tinted-vim',
     'https://github.com/tinted-theming/tinted-nvim',
-    'https://github.com/dchinmay2/alabaster.nvim',
     -- 'https://github.com/Lokaltog/monotone.nvim',
     'https://github.com/danishprakash/vim-yami',
     'https://github.com/slugbyte/lackluster.nvim',
@@ -83,13 +80,16 @@ local colorschemes = {
     -- { src = 'https://github.com/mandalay-rp/jellybeans-lua.nvim', name = 'jellybeans-lua' }
     -- 'https://github.com/Lokaltog/vim-monotone'
     'https://github.com/abxengg/hell-pine.nvim',
+    'https://github.com/davisssamuel/graphite.vim',
+    'https://github.com/gloridifice/ferra.nvim'
 }
 
 vim.pack.add(colorschemes)
 
 require('vague').setup {
+    italic = false,
     colors = {
-        bg = '#111111'
+        bg = '#000000'
     }
 }
 
@@ -245,10 +245,10 @@ require('black-metal').setup {
 -- local binary_brown = "#9E8767"
 -- local binary_offwhite = "#C0B19B"
 require('binary').setup {
-    colors = {
-          bg = '#d0ae85'
-        }
-    }
+    -- colors = {
+    --     bg = '#d0ae85'
+    -- }
+}
 
 
 require('gruvbox-minimal').setup {
@@ -444,7 +444,7 @@ require('tinted-nvim').setup {
     }
 }
 
-vim.cmd.colorscheme('vague')
+vim.cmd.colorscheme('lackluster-night')
 
 vim.api.nvim_create_autocmd('ColorScheme', {
     callback = function ()

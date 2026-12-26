@@ -75,7 +75,7 @@ local qol_extensions = {
     'https://github.com/lukas-reineke/indent-blankline.nvim',
     'https://github.com/folke/which-key.nvim',
     'https://github.com/xiyaowong/transparent.nvim',
-    'https://github.com/lewis6991/gitsigns.nvim',
+    -- 'https://github.com/lewis6991/gitsigns.nvim',
     'https://github.com/folke/zen-mode.nvim'
 }
 vim.pack.add(qol_extensions)
